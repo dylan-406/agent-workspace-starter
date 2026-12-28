@@ -155,7 +155,7 @@ To add another tool adapter, declare it in `ADAPTERS` in `scripts/inventory.py`,
 
 ## Continuous integration
 
-[The CI workflow](.github/workflows/ci.yml) runs the strict checker and the test suite on Linux and macOS with Python 3.9 and 3.13.
+[The CI workflow](.github/workflows/ci.yml) runs the strict checker and the test suite on Linux and macOS with Python 3.10 and 3.13.
 
 ## License
 
